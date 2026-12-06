@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>We have moved</title>
+<link rel="icon" href="logo.png">
+<meta http-equiv="refresh" content="5; url=https://sakithharvantechnologies.in">
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f7f4;
+    color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  img {
+    width: 120px;
+    animation: fadeIn 1s ease-out;
+  }
+  p {
+    margin: 24px 0;
+    animation: fadeIn 1s ease-out 0.3s both;
+  }
+  a {
+    color: #2d4fc4;
+    animation: fadeIn 1s ease-out 0.6s both;
+  }
+  .bar {
+    width: 220px;
+    height: 3px;
+    margin: 28px auto 0;
+    background: #e2e0da;
+    overflow: hidden;
+  }
+  .bar div {
+    height: 100%;
+    background: #2d4fc4;
+    animation: fill 4.5s linear 0.5s both;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fill {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+</style>
+</head>
+<body>
+  <div>
+    <img src="logo.png" alt="Logo">
+    <p>This site has moved. Taking you to the new address...</p>
+    <a href="https://sakithharvantechnologies.in">sakithharvantechnologies.in</a>
+    <div class="bar"><div></div></div>
+  </div>
+</body>
+</html>
